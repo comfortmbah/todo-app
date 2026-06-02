@@ -4,6 +4,21 @@ import TodoList from "./Components/TodoList";
 function App() {
   const [task, setTask] = useState('');
   const [todos, setTodos] = useState([]);
+
+  function handleSubmit(e) {
+    e.preventDefault();
+
+    if (!task.trim()) return
+
+    setTodos([...todos, {
+      id: Date.now(),
+      text: task,
+      completed: false,
+    }])
+
+    setTask('');
+  }
+
   return (
     <div className=" min-h-screen bg-slate-100 p-6">
       <div className="mx-auto max-w-xl rounded-2xl bg-white p-6 shadow-lg">
