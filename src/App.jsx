@@ -19,6 +19,10 @@ function App() {
     setTask('');
   }
 
+  function handleDelete(id) {
+    setTodos(todos.filter((todo) => todo.id !== id));
+  }
+
   return (
     <div className=" min-h-screen bg-slate-100 p-6">
       <div className="mx-auto max-w-xl rounded-2xl bg-white p-6 shadow-lg">
