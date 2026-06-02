@@ -3,8 +3,32 @@ import TodoList from "./Components/TodoList";
 
 function App() {
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
-      <h1 className="text-4xl font-bold">Todo App</h1>
+    <div className=" min-h-screen bg-slate-100 p-6">
+      <div className="mx-auto max-w-xl rounded-2xl bg-white p-6 shadow-lg">
+        <h1 className="mb-6 text-center text-3xl font-bold">Todo App</h1>
+
+        <form 
+          className="mb-6 flex gap-3">
+
+          <input
+             type="text"
+             placeholder="Add a task..."
+             className="flex-1 rounded-lg border border-gray-300 px-4 py-3 outline-none focus:ring-2 focus:ring-black"
+          />
+
+          <button
+            type="submit"
+            className="rounded-lg bg-black px-5 py-3 font-medium text-white transition hover:bg-gray-800">
+            Add
+          </button>
+        </form>
+
+        <TodoList
+           todos={todos}
+           onDelete={}
+           onToggle={}
+        />
+      </div>
     </div>
   );
 }
