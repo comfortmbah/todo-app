@@ -44,7 +44,7 @@ function App() {
              type="text"
              placeholder="Add a task..."
              value={task}
-             onChange={() => setTask(e.target.value)}
+             onChange={(e) => setTask(e.target.value)}
              className="flex-1 rounded-lg border border-gray-300 px-4 py-3 outline-none focus:ring-2 focus:ring-black"
           />
 
