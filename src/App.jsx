@@ -2,6 +2,8 @@ import { useState } from "react";
 import TodoList from "./Components/TodoList"; 
 
 function App() {
+  const [task, setTask] = useState('');
+  const [todos, setTodos] = useState([]);
   return (
     <div className=" min-h-screen bg-slate-100 p-6">
       <div className="mx-auto max-w-xl rounded-2xl bg-white p-6 shadow-lg">
