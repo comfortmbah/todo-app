@@ -23,6 +23,14 @@ function App() {
     setTodos(todos.filter((todo) => todo.id !== id));
   }
 
+  function handleToggle(id) {
+    setTodos(
+      todos.map((todo) =>
+        todo.id === id ? {...todo, completed: !todo.completed } : todo
+      )
+    );
+  }
+
   return (
     <div className=" min-h-screen bg-slate-100 p-6">
       <div className="mx-auto max-w-xl rounded-2xl bg-white p-6 shadow-lg">
