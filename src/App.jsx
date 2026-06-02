@@ -37,11 +37,14 @@ function App() {
         <h1 className="mb-6 text-center text-3xl font-bold">Todo App</h1>
 
         <form 
+          onSubmit={handleSubmit}
           className="mb-6 flex gap-3">
 
           <input
              type="text"
              placeholder="Add a task..."
+             value={task}
+             onChange={() => setTask(e.target.value)}
              className="flex-1 rounded-lg border border-gray-300 px-4 py-3 outline-none focus:ring-2 focus:ring-black"
           />
 
@@ -54,8 +57,8 @@ function App() {
 
         <TodoList
            todos={todos}
-           onDelete={}
-           onToggle={}
+           onDelete={handleDelete}
+           onToggle={handleToggle}
         />
       </div>
     </div>
