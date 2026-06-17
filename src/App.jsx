@@ -1,9 +1,14 @@
 import { useState } from "react"; 
 import TodoList from "./Components/TodoList"; 
+import { useEffect } from "react";
 
 function App() {
   const [task, setTask] = useState('');
   const [todos, setTodos] = useState([]);
+
+  useEffect(() => {
+    localStorage.setItem('todos', JSON.stringify(todos));
+  }, [todos]);
 
   function handleSubmit(e) {
     e.preventDefault();
